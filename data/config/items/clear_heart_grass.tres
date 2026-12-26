@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/items/clear_heart_grass.svg" id="1_6ahpw"]
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="2_bsc3h"]
+
+[resource]
+script = ExtResource("2_bsc3h")
+id = &"clear_heart_grass"
+display_name = "清心草"
+description = "可宁心静气的灵草，可用于炼丹或出售。"
+icon = ExtResource("1_6ahpw")
+sell_price = 9

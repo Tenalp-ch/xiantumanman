@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/items/spirit_grass_seed.svg" id="1_lxawc"]
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="2_87r02"]
+
+[resource]
+script = ExtResource("2_87r02")
+id = &"spirit_grass_seed"
+display_name = "灵草种子"
+description = "种在灵田里，约 2 个时辰后长成灵草。"
+icon = ExtResource("1_lxawc")
+category = 0

@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/base/actor_base.gd" id="1_actor_base"]
+[ext_resource type="Texture2D" path="res://assets/sprites/characters/player_placeholder.svg" id="2_placeholder"]
+[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="3_health"]
+[ext_resource type="Script" path="res://scripts/components/hurtbox_component.gd" id="4_hurtbox"]
+[ext_resource type="Script" path="res://scripts/base/state_machine.gd" id="5_state_machine"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hurtbox"]
+radius = 8.0
+
+[node name="Actor" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+input_pickable = false
+motion_mode = 1
+script = ExtResource("1_actor_base")
+
+[node name="PlaceholderSprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_placeholder")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_body")
+
+[node name="HealthComponent" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("3_health")
+
+[node name="Hurtbox" type="Area2D" parent="."]
+unique_name_in_owner = true
+collision_layer = 2
+collision_mask = 0
+input_pickable = false
+script = ExtResource("4_hurtbox")
+
+[node name="HurtboxShape" type="CollisionShape2D" parent="Hurtbox"]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_hurtbox")
+
+[node name="StateMachine" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("5_state_machine")

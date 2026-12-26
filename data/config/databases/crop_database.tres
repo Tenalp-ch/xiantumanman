@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CropDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/crop_data.gd" id="1_8mufw"]
+[ext_resource type="Resource" path="res://data/config/crops/spirit_grass.tres" id="2_xvqgv"]
+[ext_resource type="Resource" path="res://data/config/crops/clear_heart_grass.tres" id="3_o74q7"]
+[ext_resource type="Script" path="res://scripts/data/databases/crop_database.gd" id="4_s23oc"]
+[ext_resource type="Resource" path="res://data/config/crops/golden_dew_grass.tres" id="5_golden_dew"]
+[ext_resource type="Resource" path="res://data/config/crops/moonlight_lotus.tres" id="6_moonlight_lotus"]
+
+[resource]
+script = ExtResource("4_s23oc")
+crops = Array[ExtResource("1_8mufw")]([ExtResource("2_xvqgv"), ExtResource("3_o74q7"), ExtResource("5_golden_dew"), ExtResource("6_moonlight_lotus")])

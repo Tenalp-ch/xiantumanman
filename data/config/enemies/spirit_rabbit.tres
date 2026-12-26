@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1_x2e5v"]
+[ext_resource type="Script" path="res://scripts/data/stat_block.gd" id="2_kfeaa"]
+
+[sub_resource type="Resource" id="Resource_0cmux"]
+script = ExtResource("2_kfeaa")
+max_health = 30.0
+attack = 5.0
+move_speed = 50.0
+crit_chance = 0.0
+
+[resource]
+script = ExtResource("1_x2e5v")
+skill_ids = Array[StringName]([&"basic_strike"])
+experience_reward = 6
+detect_range = 180.0
+attack_range = 22.0
+id = &"spirit_rabbit"
+display_name = "灵兔"
+description = "洞天附近常见的灵兔，性情温和，但被靠近时会反击。"
+scene_path = "res://scenes/actors/enemies/enemy_spirit_rabbit.tscn"
+stats = SubResource("Resource_0cmux")
+faction = 1
+tags = Array[StringName]([&"beast"])
+drop_table_id = &"spirit_rabbit_drops"

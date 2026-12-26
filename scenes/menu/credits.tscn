@@ -1,0 +1,95 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/menu/credits.gd" id="1_credits_script"]
+
+[node name="CreditsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_credits_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0431373, 0.0627451, 0.0823529, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+theme_type_variation = &"MenuPanel"
+
+[node name="Box" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "制作名单"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_type_variation = &"SubtitleLabel"
+text = "仙途漫漫"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Center/Panel/Box"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DesignLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+text = "需求与设计：项目作者"
+horizontal_alignment = 1
+
+[node name="ProgramLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+text = "架构与程序：AI 编程助手"
+horizontal_alignment = 1
+
+[node name="EngineLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+text = "引擎：Godot 4.8"
+horizontal_alignment = 1
+
+[node name="PlaceholderLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = "当前美术与音频为占位素材，后续将替换为正式资源"
+horizontal_alignment = 1
+
+[node name="ThanksLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+text = "感谢游玩"
+horizontal_alignment = 1
+
+[node name="Spacer2" type="Control" parent="Center/Panel/Box"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BackButton" type="Button" parent="Center/Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "返回主菜单"

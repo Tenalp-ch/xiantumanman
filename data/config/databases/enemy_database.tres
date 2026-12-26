@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1_1tcwy"]
+[ext_resource type="Resource" path="res://data/config/enemies/spirit_rabbit.tres" id="2_58lc1"]
+[ext_resource type="Script" path="res://scripts/data/databases/enemy_database.gd" id="3_y17ny"]
+
+[resource]
+script = ExtResource("3_y17ny")
+enemies = Array[ExtResource("1_1tcwy")]([ExtResource("2_58lc1")])

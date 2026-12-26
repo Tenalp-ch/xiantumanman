@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RoomData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/room_data.gd" id="1_x44fi"]
+
+[resource]
+script = ExtResource("1_x44fi")
+id = &"courtyard"
+display_name = "洞天前庭"
+scene_path = "res://scenes/world/rooms/room_courtyard.tscn"
+bgm_id = &"bgm_courtyard"
+default_spawn_id = &"default"

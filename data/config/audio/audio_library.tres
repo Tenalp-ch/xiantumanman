@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AudioLibrary" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/bgm/bgm_menu.wav" id="1_bdkae"]
+[ext_resource type="AudioStream" path="res://assets/audio/bgm/bgm_courtyard.wav" id="2_6poe7"]
+[ext_resource type="Script" path="res://scripts/data/audio_library.gd" id="3_ghare"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_ui_click.wav" id="4_8df0l"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_plant.wav" id="5_447f7"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_harvest.wav" id="6_goc28"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_pickup.wav" id="7_me2gb"]
+
+[resource]
+script = ExtResource("3_ghare")
+bgm = {
+&"bgm_courtyard": ExtResource("2_6poe7"),
+&"bgm_menu": ExtResource("1_bdkae")
+}
+sfx = {
+&"sfx_harvest": ExtResource("6_goc28"),
+&"sfx_pickup": ExtResource("7_me2gb"),
+&"sfx_plant": ExtResource("5_447f7"),
+&"sfx_ui_click": ExtResource("4_8df0l")
+}

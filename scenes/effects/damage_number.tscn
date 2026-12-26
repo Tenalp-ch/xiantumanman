@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/damage_number.gd" id="1_damage_number"]
+
+[node name="DamageNumber" type="Node2D"]
+z_index = 20
+scale = Vector2(0.55, 0.55)
+script = ExtResource("1_damage_number")
+
+[node name="DamageLabel" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = -60.0
+offset_top = -30.0
+offset_right = 60.0
+offset_bottom = 0.0
+mouse_filter = 2
+text = "0"
+horizontal_alignment = 1

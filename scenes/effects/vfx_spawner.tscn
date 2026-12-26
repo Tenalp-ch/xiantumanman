@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/vfx_spawner.gd" id="1_vfx_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/effects/damage_number.tscn" id="2_damage_number"]
+
+[node name="VfxSpawner" type="Node"]
+script = ExtResource("1_vfx_spawner")
+damage_number_scene = ExtResource("2_damage_number")

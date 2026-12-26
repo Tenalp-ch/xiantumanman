@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/world/world.tscn" id="1_world_scene"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2_hud_scene"]
+[ext_resource type="PackedScene" path="res://scenes/game/popups/pause_menu.tscn" id="3_pause_menu"]
+[ext_resource type="PackedScene" path="res://scenes/effects/vfx_spawner.tscn" id="4_vfx_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/game/popups/result_popup.tscn" id="5_result_popup"]
+
+[node name="GameMain" type="Node"]
+
+[node name="World" parent="." instance=ExtResource("1_world_scene")]
+
+[node name="VfxSpawner" parent="." instance=ExtResource("4_vfx_spawner")]
+
+[node name="HUDLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="HUD" parent="HUDLayer" instance=ExtResource("2_hud_scene")]
+
+[node name="PopupLayer" type="CanvasLayer" parent="."]
+layer = 20
+
+[node name="PauseMenu" parent="PopupLayer" instance=ExtResource("3_pause_menu")]
+
+[node name="ResultPopup" parent="PopupLayer" instance=ExtResource("5_result_popup")]

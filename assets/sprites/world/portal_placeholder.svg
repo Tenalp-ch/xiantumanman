@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- 占位图：连接洞天前庭与试炼场的发光石门 -->
+  <rect x="4" y="4" width="24" height="24" fill="#243a4a" fill-opacity="0.55"/>
+  <rect x="6" y="2" width="20" height="2" fill="#9fb6c9"/>
+  <rect x="4" y="4" width="4" height="24" fill="#8fa6b8"/>
+  <rect x="24" y="4" width="4" height="24" fill="#8fa6b8"/>
+  <rect x="8" y="5" width="16" height="4" fill="#c7d8e3"/>
+  <rect x="8" y="21" width="16" height="5" fill="#c7d8e3"/>
+  <rect x="9" y="9" width="14" height="12" fill="#173847"/>
+  <rect x="11" y="11" width="10" height="8" fill="#4fc3d9" fill-opacity="0.9"/>
+  <rect x="13" y="12" width="6" height="6" fill="#c6f7fb"/>
+  <rect x="15" y="14" width="2" height="2" fill="#ffffff"/>
+  <rect x="15" y="0" width="2" height="2" fill="#e7c67a"/>
+  <rect x="2" y="13" width="2" height="6" fill="#e7c67a" fill-opacity="0.7"/>
+  <rect x="28" y="13" width="2" height="6" fill="#e7c67a" fill-opacity="0.7"/>
+  <rect x="6" y="24" width="2" height="4" fill="#5f7484"/>
+  <rect x="24" y="24" width="2" height="4" fill="#5f7484"/>
+</svg>

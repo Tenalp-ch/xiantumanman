@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dd2mncw35imj1"]
+
+[ext_resource type="Script" uid="uid://camnl2ok6wubm" path="res://scripts/actors/player/player.gd" id="1_player_script"]
+[ext_resource type="Texture2D" uid="uid://dpkqf0x41rt3d" path="res://assets/sprites/characters/player_placeholder.svg" id="2_player_texture"]
+[ext_resource type="Texture2D" path="res://assets/sprites/effects/light_radial.tres" id="3_light_texture"]
+[ext_resource type="Script" uid="uid://dk3tmxsowfk6k" path="res://scripts/effects/night_light.gd" id="4_night_light_script"]
+[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="5_health_component"]
+[ext_resource type="Script" path="res://scripts/components/hurtbox_component.gd" id="6_hurtbox_component"]
+[ext_resource type="Script" path="res://scripts/components/hitbox_component.gd" id="7_hitbox_component"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_player"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hurtbox"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_attack"]
+radius = 26.0
+
+[node name="Player" type="CharacterBody2D" groups=["player"] unique_id=698613058]
+collision_layer = 2
+input_pickable = false
+motion_mode = 1
+script = ExtResource("1_player_script")
+
+[node name="PlaceholderSprite" type="Sprite2D" parent="." unique_id=1080434383]
+texture = ExtResource("2_player_texture")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1635624499]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_player")
+
+[node name="CameraFollow" type="RemoteTransform2D" parent="." unique_id=413658614]
+remote_path = NodePath("../../../Camera2D")
+update_rotation = false
+update_scale = false
+
+[node name="NightLight" type="PointLight2D" parent="." unique_id=1855820759]
+energy = 0.0
+texture = ExtResource("3_light_texture")
+texture_scale = 1.2
+script = ExtResource("4_night_light_script")
+
+[node name="DamageAnchor" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -24)
+
+[node name="HealthComponent" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("5_health_component")
+
+[node name="Hurtbox" type="Area2D" parent="."]
+unique_name_in_owner = true
+collision_layer = 2
+collision_mask = 0
+input_pickable = false
+script = ExtResource("6_hurtbox_component")
+
+[node name="HurtboxShape" type="CollisionShape2D" parent="Hurtbox"]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_hurtbox")
+
+[node name="AttackHitbox" type="Area2D" parent="."]
+unique_name_in_owner = true
+collision_layer = 16
+collision_mask = 4
+input_pickable = false
+script = ExtResource("7_hitbox_component")
+
+[node name="AttackShape" type="CollisionShape2D" parent="AttackHitbox"]
+position = Vector2(0, 8)
+shape = SubResource("CircleShape2D_attack")
+
+[node name="AttackActiveTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.15
+one_shot = true
+
+[node name="AttackCooldownTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.8
+one_shot = true

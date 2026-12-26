@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/skill_data.gd" id="1_vtuoi"]
+
+[resource]
+script = ExtResource("1_vtuoi")
+id = &"basic_strike"
+display_name = "普通攻击"
+description = "最基础的物理攻击。"
+cooldown = 0.8
+damage = 6.0
+range = 24.0

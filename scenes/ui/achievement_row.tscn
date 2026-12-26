@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/achievement_row.gd" id="1_achievement_row"]
+
+[node name="AchievementRow" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 76)
+layout_mode = 3
+anchors_preset = 0
+theme_type_variation = &"HudPanel"
+script = ExtResource("1_achievement_row")
+
+[node name="RowBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="StatusLabel" type="Label" parent="RowBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"HintLabel"
+text = "未解锁"
+vertical_alignment = 1
+
+[node name="Info" type="VBoxContainer" parent="RowBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 3
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="RowBox/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PanelTitleLabel"
+text = "成就标题"
+
+[node name="DescriptionLabel" type="Label" parent="RowBox/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = "成就描述"
+autowrap_mode = 2

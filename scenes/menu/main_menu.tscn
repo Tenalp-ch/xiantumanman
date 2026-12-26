@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://1deb4xfrk87l"]
+
+[ext_resource type="Script" uid="uid://bmiemgnp0ewkx" path="res://scripts/menu/main_menu.gd" id="1_main_menu_script"]
+[ext_resource type="Texture2D" uid="uid://kyoqf6lh624y" path="res://assets/sprites/ui/Mainbg.png" id="2_hj162"]
+[ext_resource type="Texture2D" uid="uid://rcerwympyy8h" path="res://assets/sprites/ui/title755x270.png" id="2_kiqgm"]
+[ext_resource type="PackedScene" path="res://scenes/ui/save_load_panel.tscn" id="2_save_load_panel"]
+[ext_resource type="PackedScene" path="res://scenes/ui/achievement_list_panel.tscn" id="3_achievement_list_panel"]
+
+[node name="MainMenu" type="Control" unique_id=748250253]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_main_menu_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=59380640]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_hj162")
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1252544592]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MenuPanel" type="PanelContainer" parent="Center" unique_id=932384688]
+layout_mode = 2
+theme_type_variation = &"MenuPanel"
+
+[node name="MenuBox" type="VBoxContainer" parent="Center/MenuPanel" unique_id=856473327]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Title" type="TextureRect" parent="Center/MenuPanel/MenuBox" unique_id=1752276120]
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+texture = ExtResource("2_kiqgm")
+
+[node name="Spacer" type="Control" parent="Center/MenuPanel/MenuBox" unique_id=463926670]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="NewGameButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=1430010264]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "开始新游戏"
+
+[node name="ContinueButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=983910380]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "继续游戏"
+
+[node name="LoadGameButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=375791121]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "读取存档"
+
+[node name="SettingsButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=905684067]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "设置"
+
+[node name="CreditsButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=380399507]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "制作名单"
+
+[node name="QuitButton" type="Button" parent="Center/MenuPanel/MenuBox" unique_id=1536456817]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "退出游戏"
+
+[node name="AchievementsButton" type="Button" parent="." unique_id=1079480343]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -180.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 72.0
+grow_horizontal = 0
+text = "成就"
+
+[node name="SaveLoadPanel" parent="." unique_id=425388177 instance=ExtResource("2_save_load_panel")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="AchievementListPanel" parent="." unique_id=2058334876 instance=ExtResource("3_achievement_list_panel")]
+unique_name_in_owner = true
+layout_mode = 1

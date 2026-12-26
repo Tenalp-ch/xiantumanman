@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/room.gd" id="1_room_script"]
+[ext_resource type="PackedScene" path="res://scenes/actors/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/actors/enemies/enemy_spirit_rabbit.tscn" id="3_enemy"]
+[ext_resource type="PackedScene" path="res://scenes/world/room_portal.tscn" id="4_room_portal"]
+
+[node name="RoomTestArena" type="Node2D"]
+script = ExtResource("1_room_script")
+room_id = &"test_arena"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(320, 180)
+zoom = Vector2(2, 2)
+limit_left = 0
+limit_top = 0
+limit_right = 640
+limit_bottom = 360
+
+[node name="YSortRoot" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Player" parent="YSortRoot" instance=ExtResource("2_player")]
+position = Vector2(200, 180)
+
+[node name="SpiritRabbit" parent="YSortRoot" instance=ExtResource("3_enemy")]
+position = Vector2(240, 180)
+
+[node name="PortalToCourtyard" parent="YSortRoot" instance=ExtResource("4_room_portal")]
+position = Vector2(540, 300)
+target_room_id = &"courtyard"
+portal_title = "返回洞天"

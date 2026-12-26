@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DialogueDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/dialogue_data.gd" id="1_4w18j"]
+[ext_resource type="Resource" path="res://data/config/dialogues/mentor_intro.tres" id="2_qwop6"]
+[ext_resource type="Script" path="res://scripts/data/databases/dialogue_database.gd" id="3_bemu8"]
+
+[resource]
+script = ExtResource("3_bemu8")
+dialogues = Array[ExtResource("1_4w18j")]([ExtResource("2_qwop6")])

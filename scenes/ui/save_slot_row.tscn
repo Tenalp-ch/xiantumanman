@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/save_slot_row.gd" id="1_save_slot_row"]
+
+[node name="SaveSlotRow" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 3
+anchors_preset = 0
+theme_type_variation = &"HudPanel"
+script = ExtResource("1_save_slot_row")
+
+[node name="RowBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Info" type="VBoxContainer" parent="RowBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="SlotTitle" type="Label" parent="RowBox/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PanelTitleLabel"
+text = "存档槽 1"
+
+[node name="SummaryLabel" type="Label" parent="RowBox/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = "空存档槽"
+
+[node name="Actions" type="HBoxContainer" parent="RowBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="SaveButton" type="Button" parent="RowBox/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(84, 0)
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "保存"
+
+[node name="LoadButton" type="Button" parent="RowBox/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(84, 0)
+layout_mode = 2
+text = "读取"
+
+[node name="DeleteButton" type="Button" parent="RowBox/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(84, 0)
+layout_mode = 2
+text = "删除"

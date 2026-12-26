@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/items/moonlight_lotus_seed.svg" id="1_icon"]
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="2_item_data"]
+
+[resource]
+script = ExtResource("2_item_data")
+id = &"moonlight_lotus_seed"
+display_name = "月华莲种子"
+description = "约 5 个时辰长成月华莲；需要耐心照料。"
+icon = ExtResource("1_icon")
+category = 0
+sell_price = 5

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/prefabs/visual_entity.gd" id="1_visual_entity"]
+
+[node name="VisualEntity" type="Node2D"]
+script = ExtResource("1_visual_entity")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true

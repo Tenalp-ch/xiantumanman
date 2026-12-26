@@ -1,0 +1,91 @@
+[gd_scene load_steps=6 format=3 uid="uid://b7sutgqadmsrb"]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud_script"]
+[ext_resource type="PackedScene" path="res://scenes/ui/inventory_panel.tscn" id="2_inventory_panel_scene"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_box.tscn" id="3_dialogue_box_scene"]
+[ext_resource type="PackedScene" path="res://scenes/ui/achievement_toast.tscn" id="4_achievement_toast_scene"]
+[ext_resource type="PackedScene" path="res://scenes/ui/farm_care_panel.tscn" id="5_farm_care_panel_scene"]
+
+[node name="Hud" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_hud_script")
+
+[node name="TopBarMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="TopBar" type="HBoxContainer" parent="TopBarMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="HintPanel" type="PanelContainer" parent="TopBarMargin/TopBar"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"HudPanel"
+
+[node name="HintBox" type="VBoxContainer" parent="TopBarMargin/TopBar/HintPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Title" type="Label" parent="TopBarMargin/TopBar/HintPanel/HintBox"]
+layout_mode = 2
+theme_type_variation = &"PanelTitleLabel"
+text = "洞天前庭"
+
+[node name="Hint" type="Label" parent="TopBarMargin/TopBar/HintPanel/HintBox"]
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = "WASD 移动 · 点击灵田播种/收获 · Esc 暂停"
+
+[node name="LeftSpacer" type="Control" parent="TopBarMargin/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="TimePanel" type="PanelContainer" parent="TopBarMargin/TopBar"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"HudPanel"
+
+[node name="TimeLabel" type="Label" parent="TopBarMargin/TopBar/TimePanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PanelTitleLabel"
+text = "时间读取中…"
+horizontal_alignment = 1
+
+[node name="RightSpacer" type="Control" parent="TopBarMargin/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="RightBalance" type="Control" parent="TopBarMargin/TopBar"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="InventoryPanel" parent="." instance=ExtResource("2_inventory_panel_scene")]
+
+[node name="FarmCarePanel" parent="." instance=ExtResource("5_farm_care_panel_scene")]
+
+[node name="DialogueBox" parent="." instance=ExtResource("3_dialogue_box_scene")]
+
+[node name="AchievementToast" parent="." instance=ExtResource("4_achievement_toast_scene")]

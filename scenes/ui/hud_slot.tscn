@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud_slot.gd" id="1_hud_slot_script"]
+[ext_resource type="PackedScene" path="res://scenes/ui/item_icon.tscn" id="2_item_icon_scene"]
+
+[node name="HudSlot" type="Button"]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_hud_slot_script")
+
+[node name="SlotCenter" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ItemIcon" parent="SlotCenter" instance=ExtResource("2_item_icon_scene")]
+unique_name_in_owner = true

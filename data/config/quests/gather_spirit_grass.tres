@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/quest_objective.gd" id="1_o8oan"]
+[ext_resource type="Script" path="res://scripts/data/quest_data.gd" id="2_6wb1q"]
+
+[sub_resource type="Resource" id="Resource_xfokg"]
+script = ExtResource("1_o8oan")
+id = &"collect_spirit_grass"
+description = "收获灵草 ×2"
+target_id = &"spirit_grass"
+required_amount = 2
+
+[resource]
+script = ExtResource("2_6wb1q")
+id = &"gather_spirit_grass"
+title = "初试灵田"
+description = "在洞天灵田中收获 2 份灵草。"
+objectives = Array[ExtResource("1_o8oan")]([SubResource("Resource_xfokg")])
+reward_item_ids = Array[StringName]([&"clear_heart_grass_seed"])
+reward_counts = Array[int]([2])

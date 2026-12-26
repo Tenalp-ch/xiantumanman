@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/items/clear_heart_grass_seed.svg" id="1_x22on"]
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="2_w0rhn"]
+
+[resource]
+script = ExtResource("2_w0rhn")
+id = &"clear_heart_grass_seed"
+display_name = "清心草种子"
+description = "约 3 个时辰长成清心草。"
+icon = ExtResource("1_x22on")
+category = 0
+sell_price = 2

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AchievementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/achievement_data.gd" id="1_ach"]
+
+[resource]
+script = ExtResource("1_ach")
+id = &"first_harvest"
+title = "初见收成"
+description = "第一次收获成熟的灵材。"

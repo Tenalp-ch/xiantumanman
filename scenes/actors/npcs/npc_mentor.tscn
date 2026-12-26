@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/actors/npcs/npc_mentor.gd" id="1_npc_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/characters/mentor_spirit_placeholder.svg" id="2_npc_texture"]
+[ext_resource type="Script" path="res://scripts/base/interactable_base.gd" id="3_interactable_script"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_interact"]
+radius = 22.0
+
+[node name="NpcMentor" type="CharacterBody2D" groups=["npc"]]
+collision_layer = 8
+collision_mask = 0
+input_pickable = false
+motion_mode = 1
+script = ExtResource("1_npc_script")
+dialogue_id = &"mentor_intro"
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_npc_texture")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 10)
+shape = SubResource("CircleShape2D_body")
+
+[node name="Interactable" type="Area2D" parent="."]
+unique_name_in_owner = true
+collision_layer = 64
+collision_mask = 0
+script = ExtResource("3_interactable_script")
+
+[node name="ClickShape" type="CollisionShape2D" parent="Interactable"]
+shape = SubResource("CircleShape2D_interact")

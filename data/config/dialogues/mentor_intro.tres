@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/dialogue_data.gd" id="1_rqwn8"]
+
+[resource]
+script = ExtResource("1_rqwn8")
+id = &"mentor_intro"
+speaker_name = "大能元神"
+lines = Array[String](["……", "小友，你既得此洞天，便是有缘。", "洞天荒废已久，先从这前庭的灵田开始吧。"])

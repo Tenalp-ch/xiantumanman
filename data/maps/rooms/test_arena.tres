@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RoomData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/room_data.gd" id="1_room_data"]
+
+[resource]
+script = ExtResource("1_room_data")
+id = &"test_arena"
+display_name = "测试场地"
+scene_path = "res://scenes/world/rooms/room_test_arena.tscn"
+bgm_id = &"bgm_courtyard"
+default_spawn_id = &"default"

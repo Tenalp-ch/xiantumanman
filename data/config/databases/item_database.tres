@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_wv7w5"]
+[ext_resource type="Resource" path="res://data/config/items/spirit_grass_seed.tres" id="2_eu7so"]
+[ext_resource type="Resource" path="res://data/config/items/spirit_grass.tres" id="3_3c48b"]
+[ext_resource type="Resource" path="res://data/config/items/clear_heart_grass_seed.tres" id="4_6cplg"]
+[ext_resource type="Resource" path="res://data/config/items/clear_heart_grass.tres" id="5_4d1g5"]
+[ext_resource type="Script" path="res://scripts/data/databases/item_database.gd" id="6_6w4pn"]
+[ext_resource type="Resource" path="res://data/config/items/golden_dew_grass_seed.tres" id="7_golden_seed"]
+[ext_resource type="Resource" path="res://data/config/items/golden_dew_grass.tres" id="8_golden_grass"]
+[ext_resource type="Resource" path="res://data/config/items/moonlight_lotus_seed.tres" id="9_moon_seed"]
+[ext_resource type="Resource" path="res://data/config/items/moonlight_lotus.tres" id="10_moon_lotus"]
+[ext_resource type="Resource" path="res://data/config/items/spirit_fertilizer.tres" id="11_fertilizer"]
+
+[resource]
+script = ExtResource("6_6w4pn")
+items = Array[ExtResource("1_wv7w5")]([ExtResource("2_eu7so"), ExtResource("3_3c48b"), ExtResource("4_6cplg"), ExtResource("5_4d1g5"), ExtResource("7_golden_seed"), ExtResource("8_golden_grass"), ExtResource("9_moon_seed"), ExtResource("10_moon_lotus"), ExtResource("11_fertilizer")])

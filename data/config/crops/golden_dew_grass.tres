@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CropData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/crop_data.gd" id="1_golden_dew"]
+
+[resource]
+script = ExtResource("1_golden_dew")
+id = &"golden_dew_grass"
+display_name = "金露草"
+seed_item_id = &"golden_dew_grass_seed"
+harvest_item_id = &"golden_dew_grass"
+harvest_count = 2
+seed_return_count = 1
+growth_shichen = 4
+stage_tiles = Array[Vector2i]([Vector2i(10, 0), Vector2i(11, 0), Vector2i(12, 0)])

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AchievementDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/achievement_data.gd" id="1_ach_data"]
+[ext_resource type="Resource" path="res://data/config/achievements/first_plant.tres" id="2_first_plant"]
+[ext_resource type="Resource" path="res://data/config/achievements/first_harvest.tres" id="3_first_harvest"]
+[ext_resource type="Resource" path="res://data/config/achievements/first_dialogue.tres" id="4_first_dialogue"]
+[ext_resource type="Script" path="res://scripts/data/databases/achievement_database.gd" id="5_ach_db"]
+
+[resource]
+script = ExtResource("5_ach_db")
+achievements = Array[ExtResource("1_ach_data")]([ExtResource("2_first_plant"), ExtResource("3_first_harvest"), ExtResource("4_first_dialogue")])

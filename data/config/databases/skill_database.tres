@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkillDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/databases/skill_database.gd" id="1_cc5im"]
+[ext_resource type="Script" path="res://scripts/data/skill_data.gd" id="2_5dvjr"]
+[ext_resource type="Resource" path="res://data/config/skills/basic_strike.tres" id="3_atom3"]
+[ext_resource type="Resource" path="res://data/config/skills/spirit_focus.tres" id="4_sqtk2"]
+
+[resource]
+script = ExtResource("1_cc5im")
+skills = Array[ExtResource("2_5dvjr")]([ExtResource("3_atom3"), ExtResource("4_sqtk2")])

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!--
+    占位图：落魄修仙者（P0 测试用）。
+    正式美术到位后，直接把 player.tscn 里的 PlaceholderSprite.texture 换成正式贴图即可。
+    全部由整数坐标的色块组成，保证导入后边缘清晰。
+  -->
+  <!-- 发髻与发簪 -->
+  <rect x="13" y="2" width="6" height="3" fill="#1d1a24"/>
+  <rect x="11" y="4" width="10" height="1" fill="#c8a65a"/>
+  <!-- 后发 -->
+  <rect x="9" y="5" width="14" height="9" fill="#1d1a24"/>
+  <!-- 脸 -->
+  <rect x="11" y="8" width="10" height="6" fill="#ecd0ae"/>
+  <!-- 刘海 -->
+  <rect x="10" y="6" width="12" height="3" fill="#1d1a24"/>
+  <!-- 眼睛 -->
+  <rect x="13" y="10" width="1" height="2" fill="#15131a"/>
+  <rect x="18" y="10" width="1" height="2" fill="#15131a"/>
+  <!-- 嘴 -->
+  <rect x="15" y="13" width="2" height="1" fill="#b98e7a"/>
+  <!-- 脖子 -->
+  <rect x="14" y="14" width="4" height="2" fill="#e2c29f"/>
+  <!-- 道袍上身 -->
+  <rect x="8" y="15" width="16" height="8" fill="#3b5873"/>
+  <!-- 衣襟 -->
+  <rect x="14" y="15" width="4" height="4" fill="#e8dfc8"/>
+  <rect x="15" y="19" width="2" height="2" fill="#3b5873"/>
+  <!-- 袖口 -->
+  <rect x="6" y="17" width="2" height="6" fill="#3b5873"/>
+  <rect x="24" y="17" width="2" height="6" fill="#3b5873"/>
+  <rect x="6" y="22" width="2" height="2" fill="#ecd0ae"/>
+  <rect x="24" y="22" width="2" height="2" fill="#ecd0ae"/>
+  <!-- 腰带 -->
+  <rect x="8" y="22" width="16" height="2" fill="#c8a65a"/>
+  <rect x="15" y="22" width="2" height="2" fill="#6b5227"/>
+  <!-- 下摆 -->
+  <rect x="9" y="24" width="14" height="5" fill="#2a4054"/>
+  <rect x="15" y="25" width="2" height="4" fill="#223344"/>
+  <!-- 鞋 -->
+  <rect x="11" y="29" width="4" height="2" fill="#1c2027"/>
+  <rect x="17" y="29" width="4" height="2" fill="#1c2027"/>
+</svg>

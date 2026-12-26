@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DropTableDatabase" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/drop_table.gd" id="1_e5p44"]
+[ext_resource type="Resource" path="res://data/config/drops/spirit_rabbit_drops.tres" id="2_nkb0l"]
+[ext_resource type="Script" path="res://scripts/data/databases/drop_table_database.gd" id="3_yeruq"]
+
+[resource]
+script = ExtResource("3_yeruq")
+drop_tables = Array[ExtResource("1_e5p44")]([ExtResource("2_nkb0l")])

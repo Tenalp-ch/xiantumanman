@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CropData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/crop_data.gd" id="1_moonlight_lotus"]
+
+[resource]
+script = ExtResource("1_moonlight_lotus")
+id = &"moonlight_lotus"
+display_name = "月华莲"
+seed_item_id = &"moonlight_lotus_seed"
+harvest_item_id = &"moonlight_lotus"
+harvest_count = 2
+seed_return_count = 1
+growth_shichen = 5
+stage_tiles = Array[Vector2i]([Vector2i(13, 0), Vector2i(14, 0), Vector2i(15, 0)])

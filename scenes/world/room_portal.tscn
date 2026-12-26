@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/room_portal.gd" id="1_room_portal"]
+[ext_resource type="Texture2D" path="res://assets/sprites/world/portal_placeholder.svg" id="2_portal_texture"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_portal"]
+radius = 22.0
+
+[node name="RoomPortal" type="Area2D"]
+collision_layer = 64
+collision_mask = 0
+script = ExtResource("1_room_portal")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_portal_texture")
+
+[node name="ClickShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_portal")
+
+[node name="PortalTitle" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = -54.0
+offset_top = -58.0
+offset_right = 54.0
+offset_bottom = -30.0
+mouse_filter = 2
+theme_type_variation = &"VersionLabel"
+text = ""
+horizontal_alignment = 1
+scale = Vector2(0.75, 0.75)

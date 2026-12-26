@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="NewGameTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/new_game_template.gd" id="1_template"]
+
+[resource]
+script = ExtResource("1_template")
+room_id = &"courtyard"
+spawn_id = &"default"
+inventory_counts = {
+&"spirit_grass_seed": 4,
+&"clear_heart_grass_seed": 4,
+&"golden_dew_grass_seed": 2,
+&"moonlight_lotus_seed": 2,
+&"spirit_fertilizer": 5
+}
+selected_seed_id = &"spirit_grass_seed"
+flags = {}

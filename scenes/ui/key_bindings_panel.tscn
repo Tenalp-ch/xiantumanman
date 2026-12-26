@@ -1,0 +1,166 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/key_bindings_panel.gd" id="1_key_bindings_panel"]
+
+[node name="KeyBindingsPanel" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_key_bindings_panel")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0156863, 0.0235294, 0.0313726, 0.68)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_type_variation = &"MenuPanel"
+
+[node name="Box" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "按键设置"
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = "点击右侧按钮后按下新按键；Esc 取消。"
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="Rows" type="VBoxContainer" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="UpRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/UpRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "上移"
+
+[node name="UpKeyButton" type="Button" parent="Center/Panel/Box/Rows/UpRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DownRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/DownRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "下移"
+
+[node name="DownKeyButton" type="Button" parent="Center/Panel/Box/Rows/DownRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LeftRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/LeftRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "左移"
+
+[node name="LeftKeyButton" type="Button" parent="Center/Panel/Box/Rows/LeftRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/RightRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "右移"
+
+[node name="RightKeyButton" type="Button" parent="Center/Panel/Box/Rows/RightRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InteractRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/InteractRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "交互"
+
+[node name="InteractKeyButton" type="Button" parent="Center/Panel/Box/Rows/InteractRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PauseRow" type="HBoxContainer" parent="Center/Panel/Box/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="Center/Panel/Box/Rows/PauseRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+text = "暂停键"
+
+[node name="PauseKeyButton" type="Button" parent="Center/Panel/Box/Rows/PauseRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StatusLabel" type="Label" parent="Center/Panel/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"HintLabel"
+text = ""
+horizontal_alignment = 1
+
+[node name="Actions" type="HBoxContainer" parent="Center/Panel/Box"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ResetButton" type="Button" parent="Center/Panel/Box/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "恢复默认"
+
+[node name="BackButton" type="Button" parent="Center/Panel/Box/Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "关闭"

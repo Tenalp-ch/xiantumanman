@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- 占位图标：灵肥 -->
+  <rect x="10" y="7" width="12" height="2" fill="#6b8f3f"/>
+  <rect x="9" y="9" width="14" height="3" fill="#8fae4c"/>
+  <rect x="8" y="12" width="16" height="13" fill="#7a6547"/>
+  <rect x="10" y="15" width="12" height="8" fill="#9a835e"/>
+  <rect x="11" y="17" width="3" height="1" fill="#6b5a41"/>
+  <rect x="17" y="19" width="4" height="1" fill="#6b5a41"/>
+  <rect x="14" y="14" width="4" height="2" fill="#b6d37a"/>
+  <rect x="15" y="16" width="2" height="3" fill="#b6d37a"/>
+  <rect x="16" y="13" width="2" height="2" fill="#e7f2c2"/>
+  <rect x="12" y="21" width="3" height="1" fill="#5b4a35"/>
+  <rect x="18" y="22" width="2" height="1" fill="#5b4a35"/>
+</svg>

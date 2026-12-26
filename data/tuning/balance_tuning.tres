@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BalanceTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/balance_tuning.gd" id="1_tuning"]
+
+[resource]
+script = ExtResource("1_tuning")
+starting_seeds_per_crop = 4
+meditation_skip_shichen = 6
+water_growth_bonus_shichen = 1
+fertilizer_growth_bonus_shichen = 0
+quality_harvest_bonus_per_tier = 1
